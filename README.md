@@ -24,25 +24,25 @@ The years after the area peak illustrate this shift. **In 2024, Bangladesh harve
 
 ### Figure 1. Harvested area
 
-![Annual potato harvested area in Bangladesh, rising to a peak of 499,725 hectares in 2017](./figures/01-area.png)
+![Annual potato harvested area in Bangladesh, rising to a peak of 499,725 hectares in 2017](./01-area.png)
 
 Harvested area increased sharply from 136,277 ha in 1998 to 244,837 ha in 1999. It reached its highest recorded level in 2017 and ended the series at 456,979 ha.
 
 ### Figure 2. Yield
 
-![Annual potato yield in Bangladesh, showing a dip in 2009 and a peak of 23,198.4 kg per hectare in 2024](./figures/02-yield.png)
+![Annual potato yield in Bangladesh, showing a dip in 2009 and a peak of 23,198.4 kg per hectare in 2024](./02-yield.png)
 
 Yield fell from 16,537.3 kg/ha in 2008 to 13,336.7 kg/ha in 2009, then rebounded to 18,229.9 kg/ha in 2010. The highest yield in the series occurred in 2024, equivalent to 23.20 tonnes/ha.
 
 ### Figure 3. Production
 
-![Annual potato production in Bangladesh, first exceeding 10 million tonnes in 2017 and reaching 10.60 million in 2024](./figures/03-production.png)
+![Annual potato production in Bangladesh, first exceeding 10 million tonnes in 2017 and reaching 10.60 million in 2024](	./03-production.png)
 
 Production first exceeded 10 million tonnes in 2017. It fell to 9.61 million tonnes in 2020, then increased in each of the next four years. The 2024 harvest was the largest in the series.
 
 ### Figure 4. Percentage change within each period
 
-![Grouped bars comparing area, yield and production changes across six periods, with the largest production increase in 2001–2010](./figures/04-period-change.png)
+![Grouped bars comparing area, yield and production changes across six periods, with the largest production increase in 2001–2010](./04-period-change.png)
 
 | Period | Harvested area | Yield | Production |
 |:--|--:|--:|--:|
